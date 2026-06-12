@@ -1,13 +1,17 @@
-# GitHub Pages 网站
+# xuguuangsmt.github.io
 
-一个干净、优雅的极简风格个人网站模板。
+个人 GitHub 项目主页 — 基于 GitHub Pages 搭建，自动从 GitHub API 加载仓库和动态数据。
 
+## 技术栈
 
+- 纯 HTML + CSS + JavaScript
+- GitHub REST API 实时数据加载
+- 响应式设计 / 暗色主题
+- 无外部依赖
 
-## 许可证
+## 本地开发
 
-MIT License - 可自由使用和修改。
-
----
-
-有问题？欢迎提交 Issue 或联系：xuguangsmt@126.com
+```bash
+# 或直接打开 index.html
+python -m http.server 8080
+```
